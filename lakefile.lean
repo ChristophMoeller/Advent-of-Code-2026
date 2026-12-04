@@ -10,4 +10,6 @@ lean_lib Day02
 
 lean_lib Day03
 
+lean_lib Day04
+
 @[default_target] lean_exe aoc2026 where root := `Main
