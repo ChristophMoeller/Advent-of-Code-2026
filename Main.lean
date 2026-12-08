@@ -2,6 +2,7 @@ import Day01
 import Day02
 import Day03
 import Day04
+import Day05
 
 
 def main (args : List String) : IO Unit :=
@@ -11,4 +12,5 @@ def main (args : List String) : IO Unit :=
   | 2 => Day02.print_solution
   | 3 => Day03.print_solution
   | 4 => Day04.print_solution
+  | 5 => Day05.print_solution
   | _ => IO.println "Not solved yet"
